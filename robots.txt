@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://battalionbasefill.github.io/fallout-4-ini-manager/sitemap.xml
